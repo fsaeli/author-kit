@@ -2,7 +2,7 @@
   "sidekick": {
     "project": "Author Kit Demo",
     "editUrlLabel": "Document Authoring",
-    "editUrlPattern": "https://da.live/edit#/fsaeli/author-kit",
+    "editUrlPattern": "https://da.live/edit#/fsaeli/author-kit/index",
     "plugins": [
       {
         "id": "view-tags",
